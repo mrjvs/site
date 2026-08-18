@@ -4,5 +4,5 @@ My website
 
 ## Todos
 
-- style the mdx pages
+- style the md pages
 - add final text

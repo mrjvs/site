@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400,600&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --color-shade-800: #0a0c0b;
+  --color-shade-700: #212523;
+  --color-shade-600: #101211;
+  --color-shade-550: #151716;
+  --color-shade-500: #66746d;
+  --color-shade-400: #9faaa5;
+  --color-shade-350: #c6b39c;
+  --color-shade-300: #efdcc3;
+
+  --color-primary-100: #e1ad69;
+  --color-primary-200: #987431;
+
+  --font-body: "Open Sans", Helvetica, Arial, sans-serif;
+  --font-display: "Crimson Pro", "Open Sans", Helvetica, Arial, sans-serif;
+}
+
+body, html {
+  @apply bg-shade-800 text-shade-300 font-body;
+}
+
+::selection {
+  @apply bg-primary-200 text-white;
+}
